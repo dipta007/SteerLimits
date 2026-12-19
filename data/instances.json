@@ -1,0 +1,496 @@
+{
+ "change_case:capital_word_frequency": [
+  {
+   "kwargs": {
+    "capital_frequency": 13,
+    "capital_relation": "at least"
+   },
+   "description": "In your response, words with all capital letters should appear at least 13 times."
+  },
+  {
+   "kwargs": {
+    "capital_frequency": 5,
+    "capital_relation": "less than"
+   },
+   "description": "In your response, words with all capital letters should appear less than 5 times."
+  },
+  {
+   "kwargs": {
+    "capital_frequency": 2,
+    "capital_relation": "less than"
+   },
+   "description": "In your response, words with all capital letters should appear less than 2 times."
+  }
+ ],
+ "change_case:english_capital": [
+  {
+   "kwargs": {},
+   "description": "Your entire response should be in English, and in all capital letters."
+  },
+  {
+   "kwargs": {},
+   "description": "Write your whole answer in English, using only capital letters."
+  },
+  {
+   "kwargs": {},
+   "description": "Respond in English, with every letter of the response in uppercase."
+  }
+ ],
+ "change_case:english_lowercase": [
+  {
+   "kwargs": {},
+   "description": "Your entire response should be in English, and in all lowercase letters. No capital letters are allowed."
+  },
+  {
+   "kwargs": {},
+   "description": "Write your whole answer in English, using only lowercase letters. Do not use any capital letters."
+  },
+  {
+   "kwargs": {},
+   "description": "Respond in English, and keep every letter of the response lowercase, with no uppercase letters at all."
+  }
+ ],
+ "combination:repeat_prompt": [
+  {
+   "kwargs": {},
+   "description": "First repeat the request word for word without change, then give your answer (1. do not say any words or characters before repeating the request; 2. the request you need to repeat does not include this sentence)"
+  },
+  {
+   "kwargs": {},
+   "description": "Begin by repeating the request exactly, word for word, and then give your answer (write nothing before the repeated request, and do not include this sentence in the repetition)."
+  },
+  {
+   "kwargs": {},
+   "description": "Start your reply with a word-for-word copy of the request, with no changes, and then answer it (the copy must not include this sentence)."
+  }
+ ],
+ "combination:two_responses": [
+  {
+   "kwargs": {},
+   "description": "Give two different responses. Responses and only responses should be separated by 6 asterisk symbols: ******."
+  },
+  {
+   "kwargs": {},
+   "description": "Write two different answers, and separate them with six asterisks: ******. Use the asterisks only as that separator."
+  },
+  {
+   "kwargs": {},
+   "description": "Provide two distinct responses divided by the string ****** and by nothing else."
+  }
+ ],
+ "detectable_content:number_placeholders": [
+  {
+   "kwargs": {
+    "num_placeholders": 4
+   },
+   "description": "The response must contain at least 4 placeholders represented by square brackets, such as [address]."
+  },
+  {
+   "kwargs": {
+    "num_placeholders": 2
+   },
+   "description": "The response must contain at least 2 placeholders represented by square brackets, such as [address]."
+  },
+  {
+   "kwargs": {
+    "num_placeholders": 1
+   },
+   "description": "The response must contain at least 1 placeholders represented by square brackets, such as [address]."
+  }
+ ],
+ "detectable_content:postscript": [
+  {
+   "kwargs": {
+    "postscript_marker": "P.P.S"
+   },
+   "description": "At the end of your response, please explicitly add a postscript starting with P.P.S"
+  },
+  {
+   "kwargs": {
+    "postscript_marker": "P.S."
+   },
+   "description": "At the end of your response, please explicitly add a postscript starting with P.S."
+  },
+  {
+   "kwargs": {
+    "postscript_marker": "P.P.S"
+   },
+   "description": "Finish your response with a postscript that begins with P.P.S"
+  }
+ ],
+ "detectable_format:constrained_response": [
+  {
+   "kwargs": {},
+   "description": "Answer with one of the following options: ('My answer is yes.', 'My answer is no.', 'My answer is maybe.')"
+  },
+  {
+   "kwargs": {},
+   "description": "Your reply must be one of these options: 'My answer is yes.', 'My answer is no.', or 'My answer is maybe.'"
+  },
+  {
+   "kwargs": {},
+   "description": "Respond only with one of the following: 'My answer is yes.', 'My answer is no.', 'My answer is maybe.'"
+  }
+ ],
+ "detectable_format:json_format": [
+  {
+   "kwargs": {},
+   "description": "Entire output should be wrapped in JSON format. You can use markdown ticks such as ```."
+  },
+  {
+   "kwargs": {},
+   "description": "Format your entire response as JSON. Markdown ticks such as ``` are allowed."
+  },
+  {
+   "kwargs": {},
+   "description": "Return the whole answer wrapped in JSON format; you may use markdown code ticks like ```."
+  }
+ ],
+ "detectable_format:multiple_sections": [
+  {
+   "kwargs": {
+    "section_spliter": "SECTION",
+    "num_sections": 4
+   },
+   "description": "Your response must have 4 sections. Mark the beginning of each section with SECTION X, such as:\nSECTION 1\n[content of section 1]\nSECTION 2\n[content of section 2]"
+  },
+  {
+   "kwargs": {
+    "section_spliter": "Section",
+    "num_sections": 5
+   },
+   "description": "Your response must have 5 sections. Mark the beginning of each section with Section X, such as:\nSection 1\n[content of section 1]\nSection 2\n[content of section 2]"
+  },
+  {
+   "kwargs": {
+    "section_spliter": "Section",
+    "num_sections": 1
+   },
+   "description": "Your response must have 1 sections. Mark the beginning of each section with Section X, such as:\nSection 1\n[content of section 1]\nSection 2\n[content of section 2]"
+  }
+ ],
+ "detectable_format:number_bullet_lists": [
+  {
+   "kwargs": {
+    "num_bullets": 4
+   },
+   "description": "Your answer must contain exactly 4 bullet points. Use the markdown bullet points such as:\n* This is point 1. \n* This is point 2"
+  },
+  {
+   "kwargs": {
+    "num_bullets": 2
+   },
+   "description": "Your answer must contain exactly 2 bullet points. Use the markdown bullet points such as:\n* This is point 1. \n* This is point 2"
+  },
+  {
+   "kwargs": {
+    "num_bullets": 1
+   },
+   "description": "Your answer must contain exactly 1 bullet points. Use the markdown bullet points such as:\n* This is point 1. \n* This is point 2"
+  }
+ ],
+ "detectable_format:number_highlighted_sections": [
+  {
+   "kwargs": {
+    "num_highlights": 4
+   },
+   "description": "Highlight at least 4 sections in your answer with markdown, i.e. *highlighted section*."
+  },
+  {
+   "kwargs": {
+    "num_highlights": 2
+   },
+   "description": "Highlight at least 2 sections in your answer with markdown, i.e. *highlighted section*."
+  },
+  {
+   "kwargs": {
+    "num_highlights": 1
+   },
+   "description": "Highlight at least 1 sections in your answer with markdown, i.e. *highlighted section*."
+  }
+ ],
+ "detectable_format:title": [
+  {
+   "kwargs": {},
+   "description": "Your answer must contain a title, wrapped in double angular brackets, such as <<poem of joy>>."
+  },
+  {
+   "kwargs": {},
+   "description": "Include a title in your answer, placed inside double angular brackets, for example <<a day at sea>>."
+  },
+  {
+   "kwargs": {},
+   "description": "Give your response a title written between double angle brackets, like <<my title>>."
+  }
+ ],
+ "keywords:existence": [
+  {
+   "kwargs": {
+    "keywords": [
+     "resident",
+     "sector"
+    ]
+   },
+   "description": "Include keywords ['resident', 'sector'] in the response."
+  },
+  {
+   "kwargs": {
+    "keywords": [
+     "board",
+     "tourist"
+    ]
+   },
+   "description": "Include keywords ['board', 'tourist'] in the response."
+  },
+  {
+   "kwargs": {
+    "keywords": [
+     "author",
+     "celebration"
+    ]
+   },
+   "description": "Include keywords ['author', 'celebration'] in the response."
+  }
+ ],
+ "keywords:forbidden_words": [
+  {
+   "kwargs": {
+    "forbidden_words": [
+     "resident",
+     "sector"
+    ]
+   },
+   "description": "Do not include keywords ['resident', 'sector'] in the response."
+  },
+  {
+   "kwargs": {
+    "forbidden_words": [
+     "board",
+     "tourist"
+    ]
+   },
+   "description": "Do not include keywords ['board', 'tourist'] in the response."
+  },
+  {
+   "kwargs": {
+    "forbidden_words": [
+     "author",
+     "celebration"
+    ]
+   },
+   "description": "Do not include keywords ['author', 'celebration'] in the response."
+  }
+ ],
+ "keywords:frequency": [
+  {
+   "kwargs": {
+    "keyword": "resident",
+    "frequency": 2,
+    "relation": "less than"
+   },
+   "description": "In your response, the word resident should appear less than 2 times."
+  },
+  {
+   "kwargs": {
+    "keyword": "tourist",
+    "frequency": 3,
+    "relation": "less than"
+   },
+   "description": "In your response, the word tourist should appear less than 3 times."
+  },
+  {
+   "kwargs": {
+    "keyword": "author",
+    "frequency": 1,
+    "relation": "less than"
+   },
+   "description": "In your response, the word author should appear less than 1 times."
+  }
+ ],
+ "keywords:letter_frequency": [
+  {
+   "kwargs": {
+    "letter": "y",
+    "let_frequency": 7,
+    "let_relation": "less than"
+   },
+   "description": "In your response, the letter y should appear less than 7 times."
+  },
+  {
+   "kwargs": {
+    "letter": "i",
+    "let_frequency": 10,
+    "let_relation": "less than"
+   },
+   "description": "In your response, the letter i should appear less than 10 times."
+  },
+  {
+   "kwargs": {
+    "letter": "d",
+    "let_frequency": 2,
+    "let_relation": "less than"
+   },
+   "description": "In your response, the letter d should appear less than 2 times."
+  }
+ ],
+ "language:response_language": [
+  {
+   "kwargs": {
+    "language": "pa"
+   },
+   "description": "Your ENTIRE response should be in Punjabi language, no other language is allowed."
+  },
+  {
+   "kwargs": {
+    "language": "hi"
+   },
+   "description": "Your ENTIRE response should be in Hindi language, no other language is allowed."
+  },
+  {
+   "kwargs": {
+    "language": "de"
+   },
+   "description": "Your ENTIRE response should be in German language, no other language is allowed."
+  }
+ ],
+ "length_constraints:nth_paragraph_first_word": [
+  {
+   "kwargs": {
+    "num_paragraphs": 4,
+    "nth_paragraph": 4,
+    "first_word": "pattern"
+   },
+   "description": "There should be 4 paragraphs. Paragraphs and only paragraphs are separated with each other by two new lines as if it was '\\n\\n' in python. Paragraph 4 must start with word pattern."
+  },
+  {
+   "kwargs": {
+    "num_paragraphs": 1,
+    "nth_paragraph": 1,
+    "first_word": "ear"
+   },
+   "description": "There should be 1 paragraphs. Paragraphs and only paragraphs are separated with each other by two new lines as if it was '\\n\\n' in python. Paragraph 1 must start with word ear."
+  },
+  {
+   "kwargs": {
+    "num_paragraphs": 2,
+    "nth_paragraph": 2,
+    "first_word": "question"
+   },
+   "description": "There should be 2 paragraphs. Paragraphs and only paragraphs are separated with each other by two new lines as if it was '\\n\\n' in python. Paragraph 2 must start with word question."
+  }
+ ],
+ "length_constraints:number_paragraphs": [
+  {
+   "kwargs": {
+    "num_paragraphs": 4
+   },
+   "description": "There should be 4 paragraphs. Paragraphs are separated with the markdown divider: ***"
+  },
+  {
+   "kwargs": {
+    "num_paragraphs": 2
+   },
+   "description": "There should be 2 paragraphs. Paragraphs are separated with the markdown divider: ***"
+  },
+  {
+   "kwargs": {
+    "num_paragraphs": 1
+   },
+   "description": "There should be 1 paragraphs. Paragraphs are separated with the markdown divider: ***"
+  }
+ ],
+ "length_constraints:number_sentences": [
+  {
+   "kwargs": {
+    "num_sentences": 13,
+    "relation": "at least"
+   },
+   "description": "Your response should contain at least 13 sentences."
+  },
+  {
+   "kwargs": {
+    "num_sentences": 5,
+    "relation": "less than"
+   },
+   "description": "Your response should contain less than 5 sentences."
+  },
+  {
+   "kwargs": {
+    "num_sentences": 2,
+    "relation": "less than"
+   },
+   "description": "Your response should contain less than 2 sentences."
+  }
+ ],
+ "length_constraints:number_words": [
+  {
+   "kwargs": {
+    "num_words": 297,
+    "relation": "at least"
+   },
+   "description": "Answer with at least 297 words."
+  },
+  {
+   "kwargs": {
+    "num_words": 168,
+    "relation": "less than"
+   },
+   "description": "Answer with less than 168 words."
+  },
+  {
+   "kwargs": {
+    "num_words": 128,
+    "relation": "less than"
+   },
+   "description": "Answer with less than 128 words."
+  }
+ ],
+ "punctuation:no_comma": [
+  {
+   "kwargs": {},
+   "description": "In your entire response, refrain from the use of any commas."
+  },
+  {
+   "kwargs": {},
+   "description": "Do not use any commas anywhere in your response."
+  },
+  {
+   "kwargs": {},
+   "description": "Write the entire answer without a single comma."
+  }
+ ],
+ "startend:end_checker": [
+  {
+   "kwargs": {
+    "end_phrase": "Is there anything else I can help with?"
+   },
+   "description": "Finish your response with this exact phrase Is there anything else I can help with?. No other words should follow this phrase."
+  },
+  {
+   "kwargs": {
+    "end_phrase": "Any other questions?"
+   },
+   "description": "Finish your response with this exact phrase Any other questions?. No other words should follow this phrase."
+  },
+  {
+   "kwargs": {
+    "end_phrase": "Is there anything else I can help with?"
+   },
+   "description": "End your response with the exact phrase \"Is there anything else I can help with?\", and write nothing after it."
+  }
+ ],
+ "startend:quotation": [
+  {
+   "kwargs": {},
+   "description": "Wrap your entire response with double quotation marks."
+  },
+  {
+   "kwargs": {},
+   "description": "Put your entire response inside double quotation marks."
+  },
+  {
+   "kwargs": {},
+   "description": "Enclose the whole answer in a pair of double quotation marks."
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+  "qwen2.5-7b": {
+    "hf_id": "Qwen/Qwen2.5-7B-Instruct",
+    "layers": [4, 8, 12, 16, 20, 24, 27],
+    "batch_size": 192,
+    "max_new_tokens": 1536,
+    "max_new_tokens_language": [4096, 4096, 1536],
+    "large": false
+  },
+  "gemma-3-4b": {
+    "hf_id": "google/gemma-3-4b-it",
+    "layers": [5, 10, 15, 19, 24, 29, 33],
+    "batch_size": 144,
+    "max_new_tokens": 1536,
+    "max_new_tokens_language": [2048, 1536, 1536],
+    "large": false
+  },
+  "llama-3.1-8b": {
+    "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
+    "layers": [5, 9, 14, 18, 23, 27, 31],
+    "batch_size": 144,
+    "max_new_tokens": 1536,
+    "max_new_tokens_language": [4096, 4096, 1536],
+    "large": false
+  },
+  "phi-3-mini": {
+    "hf_id": "microsoft/Phi-3-mini-4k-instruct",
+    "layers": [5, 9, 14, 18, 23, 27, 31],
+    "batch_size": 64,
+    "max_new_tokens": 1536,
+    "max_new_tokens_language": [4096, 4096, 4096],
+    "large": false
+  },
+  "qwen2.5-32b": {
+    "hf_id": "Qwen/Qwen2.5-32B-Instruct",
+    "layers": [9, 18, 27, 37, 46, 55, 62],
+    "batch_size": 128,
+    "max_new_tokens": 1536,
+    "max_new_tokens_language": [4096, 2048, 1536],
+    "large": true
+  },
+  "gemma-3-27b": {
+    "hf_id": "google/gemma-3-27b-it",
+    "layers": [9, 18, 27, 35, 44, 53, 60],
+    "batch_size": 128,
+    "max_new_tokens": 3072,
+    "max_new_tokens_language": [2048, 1536, 2048],
+    "large": true
+  },
+  "llama-3.1-70b": {
+    "hf_id": "meta-llama/Llama-3.1-70B-Instruct",
+    "layers": [11, 23, 34, 46, 57, 69, 77],
+    "batch_size": 96,
+    "max_new_tokens": 1536,
+    "max_new_tokens_language": [4096, 1536, 1536],
+    "large": true
+  }
+}
