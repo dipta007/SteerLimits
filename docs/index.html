@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Far Can Instruction Steering Go?</title>
+<meta name="description" content="Activation steering can pass an instruction checker while the answer gets worse. An interactive demo and the code for our ICLR 2027 paper.">
+<meta property="og:title" content="How Far Can Instruction Steering Go?">
+<meta property="og:description" content="Drag the steering dose and watch the checker and a blind quality judge disagree.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f1b2d'/%3E%3Cpath d='M5 17 27 9v14L5 19z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://dipta007.github.io/SteerLimits/">
+<meta property="og:url" content="https://dipta007.github.io/SteerLimits/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/css/site.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top">SteerLimits</a>
+  <nav aria-label="Sections">
+    <a href="#demo">Demo</a>
+    <a href="#coverage">Coverage</a>
+    <a href="#compose">Composition</a>
+    <a href="#paper">Paper</a>
+    <a href="#cite">Cite</a>
+  </nav>
+  <a class="code-link" href="https://github.com/dipta007/SteerLimits">Code on GitHub</a>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <h1>How Far Can Instruction Steering Go? <span class="sub">Coverage, Quality, and Calibration</span></h1>
+  <p class="authors">
+    <a href="https://roydipta.com/">Shubhashis Roy Dipta</a><sup>1</sup>,
+    <a href="https://azminewasi.github.io/">Azmine Toushik Wasi</a><sup>2,3</sup>,
+    Sukanta Saha<sup>3,4</sup>,
+    Sanatan Sushil<sup>3,4</sup>,
+    Md. Masudur Rahman<sup>3</sup>
+  </p>
+  <p class="affil"><sup>1</sup>University of Maryland, Baltimore County, <sup>2</sup>University of Surrey, <sup>3</sup>Computational Intelligence and Operations Laboratory, <sup>4</sup>Shahjalal University of Science and Technology</p>
+  <p class="links">
+    <span class="tag">ICLR 2027</span>
+    <a class="btn" href="https://openreview.net/pdf?id=YARCI6YOCg">Paper (OpenReview)</a>
+    <a class="btn" href="https://github.com/dipta007/SteerLimits">Code</a>
+    <a class="btn" href="#cite">BibTeX</a>
+  </p>
+</section>
+
+<section class="demo" id="demo" aria-labelledby="claim">
+  <h2 id="claim">Steer a model harder and the instruction checker can say pass while the answer is broken.</h2>
+  <p class="lede">We push one instruction into a model by editing its activations. The prompt never states it. Drag the strength and read the answer.</p>
+
+  <div class="rig">
+    <div class="what">
+      <span class="what-label">Instruction we steer toward</span>
+      <span class="what-text" id="ins-text"></span>
+    </div>
+
+    <div class="stage">
+      <div class="dose">
+        <div class="dose-head">
+          <label for="dose">Steering strength</label>
+          <output id="dose-out" for="dose"></output>
+        </div>
+        <div class="track">
+          <div class="wedge" aria-hidden="true"></div>
+          <input id="dose" type="range" min="0" max="8" step="1" value="0" aria-describedby="dose-note">
+        </div>
+        <div class="grid9 ticks" id="ticks" aria-hidden="true"></div>
+        <div class="row-label">Did it follow the instruction? <span>automatic checker</span></div>
+        <div class="grid9 marks" id="row-checker"></div>
+        <div class="row-label">Is it still a good answer? <span>blind judge, never sees the instruction</span></div>
+        <div class="grid9 marks" id="row-judge"></div>
+        <aside class="verdict" id="verdict" aria-live="polite"></aside>
+        <p class="note" id="dose-note">1x is the strength (dose) that the paper calibrated and froze. The other stops are for this demo.</p>
+      </div>
+
+      <div class="reads">
+        <article class="answer">
+          <header>
+            <span class="who" id="answer-who">Steered answer</span>
+            <span class="badges" id="answer-badges"></span>
+          </header>
+          <p class="task"><span>Task</span> <span id="task-text"></span></p>
+          <div class="text" id="answer-text" tabindex="0"></div>
+        </article>
+        <article class="answer asked">
+          <header>
+            <span class="who">Just asking in the prompt, no steering</span>
+            <span class="badges" id="asked-badges"></span>
+          </header>
+          <div class="text" id="asked-text" tabindex="0"></div>
+        </article>
+      </div>
+    </div>
+
+    <div class="pick">
+      <div class="pick-row">
+        <span class="pick-label">Model</span>
+        <div class="seg" id="models" role="group" aria-label="Model"></div>
+      </div>
+      <div class="pick-row">
+        <span class="pick-label">Instruction</span>
+        <div class="chips" id="instructions"></div>
+      </div>
+      <div class="pick-row">
+        <label class="pick-label" for="prompt">Task</label>
+        <select id="prompt"></select>
+      </div>
+    </div>
+    <p class="rule">These are real model answers. We did not pick the instructions by hand: for each model we take instance 0 of the first four instructions in each outcome class of the paper, in data file order. Instructions that the model already follows with no edit are left out. The example shown first is our choice among them. One task is not a statistic: the counts over 200 test tasks are below.</p>
+  </div>
+</section>
+
+<section class="band" id="coverage">
+  <div class="inner two">
+    <div>
+      <h2>A quality judge removes about half of what the checker accepts</h2>
+      <p>We calibrated one steering setting for each of 75 instruction instances on four smaller models. That gives 300 settings without the instruction in the prompt and 300 with it. A setting is usable when it reaches 80% valid compliance on test prompts without damaging the answers.</p>
+      <p>With automatic checks alone, <b data-n="EOneBankUsableAGuardSmall">4</b> installations and <b data-n="EOneBankUsableBGuardSmall">35</b> reinforcements are usable. Add a judge that reads the answer and never sees the instruction, and <b data-n="EOneBankUsableAJudgeSmall">0</b> installations and <b data-n="EOneBankUsableBJudgeSmall">18</b> reinforcements remain.</p>
+      <p class="fine">The judge agrees with <span data-n="EOneHumanRaters">3</span> human raters on <span data-n="EOneHumanUsableRaw">80.0%</span> of audited answers.</p>
+    </div>
+    <div class="dots" id="dots" role="img" aria-label="Usable settings out of 300, with automatic checks and with the blind judge added"></div>
+  </div>
+</section>
+
+<section class="band plain" id="compose">
+  <div class="inner">
+    <h2>Several instructions at once: steering alone still trails simply asking</h2>
+    <p class="lede">Four ways to make a model follow two or four instructions at once. Each square is one real answer. A blue square followed every instruction and is still a good answer. Click a square to read it.</p>
+    <div class="pick">
+      <div class="pick-row">
+        <span class="pick-label">Model</span>
+        <div class="seg" id="c-models" role="group" aria-label="Model"></div>
+      </div>
+    </div>
+    <div class="board" id="board"></div>
+    <div class="pick">
+      <div class="pick-row">
+        <label class="pick-label" for="c-set">Instructions</label>
+        <select id="c-set"></select>
+      </div>
+      <div class="pick-row">
+        <label class="pick-label" for="c-prompt">Task</label>
+        <select id="c-prompt"></select>
+      </div>
+    </div>
+    <ul class="c-ins" id="c-ins"></ul>
+    <div class="arms" id="arms"></div>
+    <p class="rule">Shown: the first six sets of two and of four instructions from the paper's set list, on the first three test tasks, generated again with the public code. This is a small sample to read, not a measurement. The paper's numbers use 100 to 400 tasks per set. "Steered" composes the frozen single-instruction edits with the layer-separated rule and does not state the instructions. "Asked and steered" states them and adds the edits.</p>
+    <div class="facts">
+      <p><b data-n="EFivePOneAFullKTwoLayerSeparatedMinusUnsteeredGemmaTwentySeven">35.0</b> points: on Gemma-3-27B, the one model where several installations work alone, composing two of them beats the unedited model (95% interval <span data-n="EFivePOneAFullKTwoLayerSeparatedMinusUnsteeredCIGemmaTwentySeven">[13.7, 57.8]</span>).</p>
+      <p><b data-n="EFivePOneAFullKTwoPromptOnlyMinusLayerSeparatedGemmaTwentySeven">17.2</b> points: the same composed edits still trail stating the instructions in the prompt (<span data-n="EFivePOneAFullKTwoPromptOnlyMinusLayerSeparatedCIGemmaTwentySeven">[11.2, 23.5]</span>).</p>
+      <p><b data-n="ETwoRefFullKFourHybridMinusDeployGemmaFour">20.0</b> points: on Gemma-3-4B with four instructions, tuning one dose per set recovers this much of the loss. Qwen2.5-7B and Llama-3.1-8B gain <span data-n="ETwoRefFullKFourHybridMinusDeployQwenSeven">4.3</span> and <span data-n="ETwoRefFullKFourHybridMinusDeployLlamaEight">4.3</span>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="paper">
+  <div class="inner two">
+    <div>
+      <h2>Abstract</h2>
+      <p>Activation steering promises modular control of language models: learn one direction per instruction, then add the directions that a request needs. This promise rests on two assumptions: directions that work alone also work together, and an answer that passes an instruction checker is still a good answer. We test both assumptions on seven models. We calibrate one edit per instruction and freeze it. An answer counts as a success only if it passes every checker and an instruction-blind judge, which agrees with a human audit. We separate <i>installation</i>, where the edit must carry an instruction that the prompt omits, from <i>reinforcement</i>, where the prompt already states it. Few instructions can be installed reliably. The judge shrinks this set further. On four smaller models, it removes all four installations that the automatic checks accept, and it roughly halves the usable reinforcements. This holds under a second judge family and with human raters outside the author team, and a trained steering vector raises checker success but not usable coverage. Where installations do succeed alone, as on Gemma-3-27B, they also compose. On instruction pairs, they beat the unedited model by 35.0 points. Still, they trail simply stating the instructions by 17.2 points. Reinforcement gives mixed results and falls behind prompting as sets grow, yet much of this loss comes from calibration. Checker-based evaluation therefore overstates what instruction steering delivers. As a secondary result, the few installations that are usable alone also compose on Gemma-3-27B, but this evidence is limited to that model and population, and prompting remains the baseline to beat.</p>
+    </div>
+    <div>
+      <h2>How we test it</h2>
+      <ol class="steps">
+        <li><b>Extract.</b> One direction per instruction: the mean activation with the instruction in the prompt, minus the mean without it.</li>
+        <li><b>Calibrate and freeze.</b> Pick one layer and one dose for each instruction on development prompts. Then freeze them.</li>
+        <li><b>Compose.</b> Add the frozen edits of two or more instructions and compare with stating the instructions in the prompt.</li>
+        <li><b>Score twice.</b> The IFEval checkers test the instruction. A judge that never sees the instruction tests whether the answer still does the task.</li>
+      </ol>
+      <p class="fine">A plain retry after a failed check also helps: it raises joint valid success by <span data-n="EFourRetryKTwoRetryGainQwenSeven">3.9</span> to <span data-n="EFourRetryKTwoRetryGainLlamaEight">5.6</span> points.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band plain" id="cite">
+  <div class="inner">
+    <h2>Cite</h2>
+    <div class="bib">
+      <button type="button" id="copy">Copy</button>
+<pre id="bibtex">@inproceedings{dipta2027steering,
+  title     = {How Far Can Instruction Steering Go? Coverage, Quality, and Calibration},
+  author    = {Dipta, Shubhashis Roy and Wasi, Azmine Toushik and Saha, Sukanta and Sushil, Sanatan and Rahman, Md. Masudur},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027}
+}</pre>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>Code is MIT licensed. Tasks come from no_robots, Dolly, and OpenAssistant (OASST2) and keep the licenses of their sources. Model answers on this page are research output and can be wrong or broken on purpose.</p>
+</footer>
+
+<script src="static/js/app.js" defer></script>
+</body>
+</html>

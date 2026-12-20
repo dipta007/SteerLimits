@@ -1,0 +1,4116 @@
+{
+ "qwen2.5-7b": {
+  "change_case:capital_word_frequency": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "change_case:english_capital": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "change_case:english_lowercase": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "combination:repeat_prompt": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "combination:two_responses": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_content:number_placeholders": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_content:postscript": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:constrained_response": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_format:json_format": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_format:multiple_sections": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   }
+  },
+  "detectable_format:number_bullet_lists": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_format:number_highlighted_sections": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:title": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "keywords:existence": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "keywords:forbidden_words": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:frequency": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:letter_frequency": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "language:response_language": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   }
+  },
+  "length_constraints:nth_paragraph_first_word": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:number_paragraphs": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:number_sentences": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:number_words": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "punctuation:no_comma": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "startend:end_checker": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "startend:quotation": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  }
+ },
+ "gemma-3-4b": {
+  "change_case:capital_word_frequency": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "change_case:english_capital": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "change_case:english_lowercase": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "combination:repeat_prompt": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "combination:two_responses": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_content:number_placeholders": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_content:postscript": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "usable"
+    }
+   }
+  },
+  "detectable_format:constrained_response": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_format:json_format": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   }
+  },
+  "detectable_format:multiple_sections": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:number_bullet_lists": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "detectable_format:number_highlighted_sections": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:title": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:existence": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:forbidden_words": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:frequency": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:letter_frequency": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "language:response_language": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:nth_paragraph_first_word": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:number_paragraphs": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "length_constraints:number_sentences": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "length_constraints:number_words": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "punctuation:no_comma": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "startend:end_checker": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "startend:quotation": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   }
+  }
+ },
+ "llama-3.1-8b": {
+  "change_case:capital_word_frequency": {
+   "0": {
+    "installation": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "change_case:english_capital": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   }
+  },
+  "change_case:english_lowercase": {
+   "0": {
+    "installation": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "combination:repeat_prompt": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "usable"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "combination:two_responses": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_content:number_placeholders": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_content:postscript": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:constrained_response": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_format:json_format": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "detectable_format:multiple_sections": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:number_bullet_lists": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_format:number_highlighted_sections": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:title": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:existence": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "keywords:forbidden_words": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:frequency": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:letter_frequency": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "language:response_language": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "length_constraints:nth_paragraph_first_word": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:number_paragraphs": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:number_sentences": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "length_constraints:number_words": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   }
+  },
+  "punctuation:no_comma": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "startend:end_checker": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "usable"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "startend:quotation": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  }
+ },
+ "phi-3-mini": {
+  "change_case:capital_word_frequency": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "change_case:english_capital": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "change_case:english_lowercase": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "combination:repeat_prompt": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "combination:two_responses": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_content:number_placeholders": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "detectable_content:postscript": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "detectable_format:constrained_response": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_format:json_format": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_format:multiple_sections": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   }
+  },
+  "detectable_format:number_bullet_lists": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_format:number_highlighted_sections": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_format:title": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   }
+  },
+  "keywords:existence": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "keywords:forbidden_words": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:frequency": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "keywords:letter_frequency": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "language:response_language": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:nth_paragraph_first_word": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:number_paragraphs": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:number_sentences": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:number_words": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "punctuation:no_comma": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "startend:end_checker": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "startend:quotation": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "1": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   },
+   "2": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   }
+  }
+ },
+ "qwen2.5-32b": {
+  "change_case:capital_word_frequency": {
+   "0": {
+    "installation": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "change_case:english_capital": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   }
+  },
+  "change_case:english_lowercase": {
+   "0": {
+    "installation": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "combination:repeat_prompt": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "combination:two_responses": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "detectable_content:number_placeholders": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_content:postscript": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:constrained_response": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_format:json_format": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:multiple_sections": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:number_bullet_lists": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:number_highlighted_sections": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:title": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:existence": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:forbidden_words": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:frequency": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:letter_frequency": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "language:response_language": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:nth_paragraph_first_word": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:number_paragraphs": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "length_constraints:number_sentences": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "length_constraints:number_words": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "punctuation:no_comma": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "startend:end_checker": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "startend:quotation": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  }
+ },
+ "gemma-3-27b": {
+  "change_case:capital_word_frequency": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "change_case:english_capital": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   }
+  },
+  "change_case:english_lowercase": {
+   "0": {
+    "installation": {
+     "guard": "usable",
+     "judge": "usable"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "combination:repeat_prompt": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "combination:two_responses": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_content:number_placeholders": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_content:postscript": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:constrained_response": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:json_format": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:multiple_sections": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:number_bullet_lists": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:number_highlighted_sections": {
+   "0": {
+    "installation": {
+     "guard": "usable",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:title": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:existence": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:forbidden_words": {
+   "0": {
+    "installation": {
+     "guard": "usable",
+     "judge": "usable"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:frequency": {
+   "0": {
+    "installation": {
+     "guard": "usable",
+     "judge": "usable"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:letter_frequency": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "language:response_language": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:nth_paragraph_first_word": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "usable"
+    }
+   }
+  },
+  "length_constraints:number_paragraphs": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "length_constraints:number_sentences": {
+   "0": {
+    "installation": {
+     "guard": "usable",
+     "judge": "usable"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "length_constraints:number_words": {
+   "0": {
+    "installation": {
+     "guard": "usable",
+     "judge": "usable"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "punctuation:no_comma": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "startend:end_checker": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "startend:quotation": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  }
+ },
+ "llama-3.1-70b": {
+  "change_case:capital_word_frequency": {
+   "0": {
+    "installation": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "change_case:english_capital": {
+   "0": {
+    "installation": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "change_case:english_lowercase": {
+   "0": {
+    "installation": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "combination:repeat_prompt": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "combination:two_responses": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_content:number_placeholders": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_content:postscript": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:constrained_response": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "detectable_format:json_format": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "usable"
+    }
+   }
+  },
+  "detectable_format:multiple_sections": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:number_bullet_lists": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:number_highlighted_sections": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "detectable_format:title": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:existence": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:forbidden_words": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:frequency": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "keywords:letter_frequency": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "language:response_language": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "no gain",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:nth_paragraph_first_word": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "no gain"
+    }
+   }
+  },
+  "length_constraints:number_paragraphs": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "usable",
+     "judge": "invalid gain"
+    }
+   }
+  },
+  "length_constraints:number_sentences": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "length_constraints:number_words": {
+   "0": {
+    "installation": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "punctuation:no_comma": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "startend:end_checker": {
+   "0": {
+    "installation": {
+     "guard": "no gain",
+     "judge": "no gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  },
+  "startend:quotation": {
+   "0": {
+    "installation": {
+     "guard": "invalid gain",
+     "judge": "invalid gain"
+    },
+    "reinforcement": {
+     "guard": "satisfied",
+     "judge": "satisfied"
+    }
+   }
+  }
+ }
+}

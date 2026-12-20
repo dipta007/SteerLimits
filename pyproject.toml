@@ -1,0 +1,32 @@
+[project]
+name = "steerlimits"
+version = "0.1.0"
+description = "Code for 'How Far Can Instruction Steering Go? Coverage, Quality, and Calibration'"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "torch>=2.4",
+    "transformers==5.16.1",  # the version of the paper runs
+    "accelerate>=1.0",
+    "anthropic>=0.60",
+    # IFEval checkers in third_party/
+    "absl-py>=1.4",
+    "immutabledict>=4.0",
+    "langdetect>=1.0.9",
+    "nltk>=3.9",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["steer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

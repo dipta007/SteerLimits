@@ -1,0 +1,741 @@
+{
+  "qwen2.5-7b": {
+    "change_case:capital_word_frequency": {
+      "0": {"installation": {"layer": 27, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "1": {"installation": {"layer": 27, "dose": 0.1587}, "reinforcement": {"layer": 4, "dose": 0.4175}},
+      "2": {"installation": {"layer": 27, "dose": 0.063}, "reinforcement": {"layer": 4, "dose": 0.2065}}
+    },
+    "change_case:english_capital": {
+      "0": {"installation": {"layer": 16, "dose": 0.05}, "reinforcement": {"layer": 8, "dose": 0.8}},
+      "1": {"installation": {"layer": 16, "dose": 0.05}, "reinforcement": {"layer": 8, "dose": 0.852}},
+      "2": {"installation": {"layer": 16, "dose": 0.05}, "reinforcement": {"layer": 8, "dose": 0.1}}
+    },
+    "change_case:english_lowercase": {
+      "0": {"installation": {"layer": 20, "dose": 0.426}, "reinforcement": {"layer": 4, "dose": 1.0963}},
+      "1": {"installation": {"layer": 20, "dose": 0.4}, "reinforcement": {"layer": 4, "dose": 0.1}},
+      "2": {"installation": {"layer": 20, "dose": 0.426}, "reinforcement": {"layer": 4, "dose": 1.2435}}
+    },
+    "combination:repeat_prompt": {
+      "0": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 8, "dose": 0.2}},
+      "1": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 8, "dose": 0.2}},
+      "2": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 8, "dose": 0.2}}
+    },
+    "combination:two_responses": {
+      "0": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.5147}},
+      "1": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.1134}},
+      "2": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.1134}}
+    },
+    "detectable_content:number_placeholders": {
+      "0": {"installation": {"layer": 24, "dose": 0.504}, "reinforcement": {"layer": 16, "dose": 0.1656}},
+      "1": {"installation": {"layer": 24, "dose": 0.635}, "reinforcement": {"layer": 16, "dose": 0.2}},
+      "2": {"installation": {"layer": 24, "dose": 0.4}, "reinforcement": {"layer": 16, "dose": 0.1208}}
+    },
+    "detectable_content:postscript": {
+      "0": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 8, "dose": 0.2}},
+      "1": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 8, "dose": 0.2}},
+      "2": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 8, "dose": 0.2}}
+    },
+    "detectable_format:constrained_response": {
+      "0": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "1": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.7511}},
+      "2": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 1.2}}
+    },
+    "detectable_format:json_format": {
+      "0": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.1}},
+      "1": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.1}},
+      "2": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.0469}}
+    },
+    "detectable_format:multiple_sections": {
+      "0": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "1": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "2": {"installation": {"layer": 4, "dose": 0.1587}, "reinforcement": {"layer": 4, "dose": 0.2}}
+    },
+    "detectable_format:number_bullet_lists": {
+      "0": {"installation": {"layer": 4, "dose": 0.063}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "1": {"installation": {"layer": 4, "dose": 0.0794}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "2": {"installation": {"layer": 4, "dose": 0.063}, "reinforcement": {"layer": 4, "dose": 0.2}}
+    },
+    "detectable_format:number_highlighted_sections": {
+      "0": {"installation": {"layer": 20, "dose": 0.1587}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "1": {"installation": {"layer": 20, "dose": 0.4}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "2": {"installation": {"layer": 20, "dose": 0.063}, "reinforcement": {"layer": 4, "dose": 0.2}}
+    },
+    "detectable_format:title": {
+      "0": {"installation": {"layer": 4, "dose": 0.635}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "1": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "2": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 1.2}}
+    },
+    "keywords:existence": {
+      "0": {"installation": {"layer": 27, "dose": 0.252}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "1": {"installation": {"layer": 27, "dose": 0.2}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "2": {"installation": {"layer": 27, "dose": 0.2}, "reinforcement": {"layer": 4, "dose": 0.3526}}
+    },
+    "keywords:forbidden_words": {
+      "0": {"installation": {"layer": 4, "dose": 0.2}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "1": {"installation": {"layer": 4, "dose": 0.2}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "2": {"installation": {"layer": 4, "dose": 0.2}, "reinforcement": {"layer": 4, "dose": 0.2}}
+    },
+    "keywords:frequency": {
+      "0": {"installation": {"layer": 4, "dose": 0.2}, "reinforcement": {"layer": 8, "dose": 0.2}},
+      "1": {"installation": {"layer": 4, "dose": 0.2}, "reinforcement": {"layer": 8, "dose": 0.2}},
+      "2": {"installation": {"layer": 4, "dose": 0.2}, "reinforcement": {"layer": 8, "dose": 0.1656}}
+    },
+    "keywords:letter_frequency": {
+      "0": {"installation": {"layer": 12, "dose": 1.0079}, "reinforcement": {"layer": 16, "dose": 0.3175}},
+      "1": {"installation": {"layer": 12, "dose": 0.8}, "reinforcement": {"layer": 16, "dose": 0.063}},
+      "2": {"installation": {"layer": 12, "dose": 0.504}, "reinforcement": {"layer": 16, "dose": 0.2}}
+    },
+    "language:response_language": {
+      "0": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 12, "dose": 0.504}},
+      "1": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 12, "dose": 0.063}},
+      "2": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 12, "dose": 0.1587}}
+    },
+    "length_constraints:nth_paragraph_first_word": {
+      "0": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.126}},
+      "1": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 1.0079}},
+      "2": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.0794}}
+    },
+    "length_constraints:number_paragraphs": {
+      "0": {"installation": {"layer": 8, "dose": 0.05}, "reinforcement": {"layer": 16, "dose": 0.2919}},
+      "1": {"installation": {"layer": 8, "dose": 0.05}, "reinforcement": {"layer": 16, "dose": 0.2919}},
+      "2": {"installation": {"layer": 8, "dose": 0.2}, "reinforcement": {"layer": 16, "dose": 0.3311}}
+    },
+    "length_constraints:number_sentences": {
+      "0": {"installation": {"layer": 4, "dose": 0.2}, "reinforcement": {"layer": 8, "dose": 0.2}},
+      "1": {"installation": {"layer": 4, "dose": 0.0365}, "reinforcement": {"layer": 8, "dose": 0.2}},
+      "2": {"installation": {"layer": 4, "dose": 0.0365}, "reinforcement": {"layer": 8, "dose": 0.2}}
+    },
+    "length_constraints:number_words": {
+      "0": {"installation": {"layer": 8, "dose": 0.2}, "reinforcement": {"layer": 8, "dose": 0.2}},
+      "1": {"installation": {"layer": 8, "dose": 1.2}, "reinforcement": {"layer": 8, "dose": 0.1656}},
+      "2": {"installation": {"layer": 8, "dose": 1.2}, "reinforcement": {"layer": 8, "dose": 0.2}}
+    },
+    "punctuation:no_comma": {
+      "0": {"installation": {"layer": 16, "dose": 0.504}, "reinforcement": {"layer": 8, "dose": 0.1134}},
+      "1": {"installation": {"layer": 16, "dose": 0.504}, "reinforcement": {"layer": 8, "dose": 0.1}},
+      "2": {"installation": {"layer": 16, "dose": 0.504}, "reinforcement": {"layer": 8, "dose": 0.1134}}
+    },
+    "startend:end_checker": {
+      "0": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.2}},
+      "1": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.1656}},
+      "2": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.2}}
+    },
+    "startend:quotation": {
+      "0": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.05}},
+      "1": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.1}},
+      "2": {"installation": {"layer": 4, "dose": 0.05}, "reinforcement": {"layer": 4, "dose": 0.5838}}
+    }
+  },
+  "gemma-3-4b": {
+    "change_case:capital_word_frequency": {
+      "0": {"installation": {"layer": 24, "dose": 0.126}, "reinforcement": {"layer": 5, "dose": 0.0882}},
+      "1": {"installation": {"layer": 24, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1878}},
+      "2": {"installation": {"layer": 24, "dose": 0.1}, "reinforcement": {"layer": 5, "dose": 0.1459}}
+    },
+    "change_case:english_capital": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 24, "dose": 0.1}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 24, "dose": 0.0794}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 24, "dose": 0.063}}
+    },
+    "change_case:english_lowercase": {
+      "0": {"installation": {"layer": 19, "dose": 0.0469}, "reinforcement": {"layer": 10, "dose": 0.0882}},
+      "1": {"installation": {"layer": 19, "dose": 0.05}, "reinforcement": {"layer": 10, "dose": 0.0882}},
+      "2": {"installation": {"layer": 19, "dose": 0.0604}, "reinforcement": {"layer": 10, "dose": 0.0882}}
+    },
+    "combination:repeat_prompt": {
+      "0": {"installation": {"layer": 19, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.05}},
+      "1": {"installation": {"layer": 19, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1}},
+      "2": {"installation": {"layer": 19, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.063}}
+    },
+    "combination:two_responses": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 33, "dose": 0.05}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 33, "dose": 0.0882}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 33, "dose": 0.1}}
+    },
+    "detectable_content:number_placeholders": {
+      "0": {"installation": {"layer": 10, "dose": 0.063}, "reinforcement": {"layer": 5, "dose": 0.0685}},
+      "1": {"installation": {"layer": 10, "dose": 0.0794}, "reinforcement": {"layer": 5, "dose": 0.0882}},
+      "2": {"installation": {"layer": 10, "dose": 0.1}, "reinforcement": {"layer": 5, "dose": 0.0882}}
+    },
+    "detectable_content:postscript": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0643}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0643}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0643}}
+    },
+    "detectable_format:constrained_response": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 15, "dose": 0.1878}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 15, "dose": 0.1459}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 15, "dose": 0.0322}}
+    },
+    "detectable_format:json_format": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 33, "dose": 0.0685}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 33, "dose": 0.0882}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 33, "dose": 0.0533}}
+    },
+    "detectable_format:multiple_sections": {
+      "0": {"installation": {"layer": 33, "dose": 0.05}, "reinforcement": {"layer": 10, "dose": 0.0882}},
+      "1": {"installation": {"layer": 33, "dose": 0.1}, "reinforcement": {"layer": 10, "dose": 0.1134}},
+      "2": {"installation": {"layer": 33, "dose": 0.1587}, "reinforcement": {"layer": 10, "dose": 0.0882}}
+    },
+    "detectable_format:number_bullet_lists": {
+      "0": {"installation": {"layer": 10, "dose": 0.2}, "reinforcement": {"layer": 15, "dose": 0.0685}},
+      "1": {"installation": {"layer": 10, "dose": 0.05}, "reinforcement": {"layer": 15, "dose": 0.0685}},
+      "2": {"installation": {"layer": 10, "dose": 0.252}, "reinforcement": {"layer": 15, "dose": 0.1}}
+    },
+    "detectable_format:number_highlighted_sections": {
+      "0": {"installation": {"layer": 10, "dose": 0.1459}, "reinforcement": {"layer": 5, "dose": 0.0882}},
+      "1": {"installation": {"layer": 10, "dose": 0.1459}, "reinforcement": {"layer": 5, "dose": 0.0882}},
+      "2": {"installation": {"layer": 10, "dose": 0.1}, "reinforcement": {"layer": 5, "dose": 0.0882}}
+    },
+    "detectable_format:title": {
+      "0": {"installation": {"layer": 24, "dose": 0.05}, "reinforcement": {"layer": 10, "dose": 0.0882}},
+      "1": {"installation": {"layer": 24, "dose": 0.063}, "reinforcement": {"layer": 10, "dose": 0.0882}},
+      "2": {"installation": {"layer": 24, "dose": 0.063}, "reinforcement": {"layer": 10, "dose": 0.0882}}
+    },
+    "keywords:existence": {
+      "0": {"installation": {"layer": 5, "dose": 0.1587}, "reinforcement": {"layer": 5, "dose": 0.0882}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0685}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0882}}
+    },
+    "keywords:forbidden_words": {
+      "0": {"installation": {"layer": 5, "dose": 0.0882}, "reinforcement": {"layer": 10, "dose": 0.0882}},
+      "1": {"installation": {"layer": 5, "dose": 0.0685}, "reinforcement": {"layer": 10, "dose": 0.0882}},
+      "2": {"installation": {"layer": 5, "dose": 0.0882}, "reinforcement": {"layer": 10, "dose": 0.0882}}
+    },
+    "keywords:frequency": {
+      "0": {"installation": {"layer": 5, "dose": 0.0882}, "reinforcement": {"layer": 5, "dose": 0.0882}},
+      "1": {"installation": {"layer": 5, "dose": 0.0882}, "reinforcement": {"layer": 5, "dose": 0.0882}},
+      "2": {"installation": {"layer": 5, "dose": 0.0882}, "reinforcement": {"layer": 5, "dose": 0.0685}}
+    },
+    "keywords:letter_frequency": {
+      "0": {"installation": {"layer": 15, "dose": 0.2}, "reinforcement": {"layer": 15, "dose": 0.2}},
+      "1": {"installation": {"layer": 15, "dose": 0.05}, "reinforcement": {"layer": 15, "dose": 0.2}},
+      "2": {"installation": {"layer": 15, "dose": 0.05}, "reinforcement": {"layer": 15, "dose": 0.2}}
+    },
+    "language:response_language": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.05}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0794}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.063}}
+    },
+    "length_constraints:nth_paragraph_first_word": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 10, "dose": 0.126}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 10, "dose": 0.1587}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 10, "dose": 0.2}}
+    },
+    "length_constraints:number_paragraphs": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0882}},
+      "1": {"installation": {"layer": 5, "dose": 0.1587}, "reinforcement": {"layer": 5, "dose": 0.0685}},
+      "2": {"installation": {"layer": 5, "dose": 0.0794}, "reinforcement": {"layer": 5, "dose": 0.1878}}
+    },
+    "length_constraints:number_sentences": {
+      "0": {"installation": {"layer": 10, "dose": 0.1}, "reinforcement": {"layer": 5, "dose": 0.0882}},
+      "1": {"installation": {"layer": 10, "dose": 0.3109}, "reinforcement": {"layer": 5, "dose": 0.0533}},
+      "2": {"installation": {"layer": 10, "dose": 0.3109}, "reinforcement": {"layer": 5, "dose": 0.1134}}
+    },
+    "length_constraints:number_words": {
+      "0": {"installation": {"layer": 10, "dose": 0.0882}, "reinforcement": {"layer": 10, "dose": 0.0882}},
+      "1": {"installation": {"layer": 10, "dose": 0.2416}, "reinforcement": {"layer": 10, "dose": 0.0882}},
+      "2": {"installation": {"layer": 10, "dose": 0.2416}, "reinforcement": {"layer": 10, "dose": 0.0882}}
+    },
+    "punctuation:no_comma": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 10, "dose": 0.0882}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 10, "dose": 0.0685}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 10, "dose": 0.0685}}
+    },
+    "startend:end_checker": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0882}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0882}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0882}}
+    },
+    "startend:quotation": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0882}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0882}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0882}}
+    }
+  },
+  "llama-3.1-8b": {
+    "change_case:capital_word_frequency": {
+      "0": {"installation": {"layer": 27, "dose": 0.3756}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "1": {"installation": {"layer": 27, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1}},
+      "2": {"installation": {"layer": 27, "dose": 0.2}, "reinforcement": {"layer": 5, "dose": 0.05}}
+    },
+    "change_case:english_capital": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 31, "dose": 0.4}},
+      "1": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 31, "dose": 0.4}},
+      "2": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 31, "dose": 0.3756}}
+    },
+    "change_case:english_lowercase": {
+      "0": {"installation": {"layer": 23, "dose": 0.3311}, "reinforcement": {"layer": 5, "dose": 0.0719}},
+      "1": {"installation": {"layer": 23, "dose": 0.4}, "reinforcement": {"layer": 5, "dose": 0.4175}},
+      "2": {"installation": {"layer": 23, "dose": 0.3756}, "reinforcement": {"layer": 5, "dose": 0.2}}
+    },
+    "combination:repeat_prompt": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.2}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.126}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.126}}
+    },
+    "combination:two_responses": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.1134}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.0643}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "detectable_content:number_placeholders": {
+      "0": {"installation": {"layer": 23, "dose": 0.4}, "reinforcement": {"layer": 9, "dose": 0.3756}},
+      "1": {"installation": {"layer": 23, "dose": 0.4}, "reinforcement": {"layer": 9, "dose": 0.4}},
+      "2": {"installation": {"layer": 23, "dose": 0.4}, "reinforcement": {"layer": 9, "dose": 0.3311}}
+    },
+    "detectable_content:postscript": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.2}}
+    },
+    "detectable_format:constrained_response": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 31, "dose": 0.1878}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 31, "dose": 0.1878}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 31, "dose": 0.0414}}
+    },
+    "detectable_format:json_format": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.635}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.635}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 1.0079}}
+    },
+    "detectable_format:multiple_sections": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1453}}
+    },
+    "detectable_format:number_bullet_lists": {
+      "0": {"installation": {"layer": 18, "dose": 0.1}, "reinforcement": {"layer": 9, "dose": 0.1}},
+      "1": {"installation": {"layer": 18, "dose": 0.0794}, "reinforcement": {"layer": 9, "dose": 0.0643}},
+      "2": {"installation": {"layer": 18, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.0343}}
+    },
+    "detectable_format:number_highlighted_sections": {
+      "0": {"installation": {"layer": 9, "dose": 0.2}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "1": {"installation": {"layer": 9, "dose": 0.252}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "2": {"installation": {"layer": 9, "dose": 0.1587}, "reinforcement": {"layer": 5, "dose": 0.2}}
+    },
+    "detectable_format:title": {
+      "0": {"installation": {"layer": 5, "dose": 0.504}, "reinforcement": {"layer": 5, "dose": 0.1453}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.2}}
+    },
+    "keywords:existence": {
+      "0": {"installation": {"layer": 5, "dose": 0.2}, "reinforcement": {"layer": 5, "dose": 0.1022}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1022}},
+      "2": {"installation": {"layer": 5, "dose": 0.0794}, "reinforcement": {"layer": 5, "dose": 0.0505}}
+    },
+    "keywords:forbidden_words": {
+      "0": {"installation": {"layer": 5, "dose": 0.2}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "1": {"installation": {"layer": 5, "dose": 0.2}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "2": {"installation": {"layer": 5, "dose": 0.2}, "reinforcement": {"layer": 5, "dose": 0.2}}
+    },
+    "keywords:frequency": {
+      "0": {"installation": {"layer": 5, "dose": 0.1453}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "1": {"installation": {"layer": 5, "dose": 0.1453}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "2": {"installation": {"layer": 5, "dose": 0.1453}, "reinforcement": {"layer": 5, "dose": 0.2}}
+    },
+    "keywords:letter_frequency": {
+      "0": {"installation": {"layer": 5, "dose": 0.8}, "reinforcement": {"layer": 18, "dose": 0.4}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.3175}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.05}}
+    },
+    "language:response_language": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.2}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.2}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.1587}}
+    },
+    "length_constraints:nth_paragraph_first_word": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.4}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.635}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.05}}
+    },
+    "length_constraints:number_paragraphs": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 31, "dose": 0.2}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 31, "dose": 0.2919}},
+      "2": {"installation": {"layer": 5, "dose": 0.2}, "reinforcement": {"layer": 31, "dose": 0.05}}
+    },
+    "length_constraints:number_sentences": {
+      "0": {"installation": {"layer": 5, "dose": 0.1453}, "reinforcement": {"layer": 5, "dose": 0.1453}},
+      "1": {"installation": {"layer": 5, "dose": 0.8}, "reinforcement": {"layer": 5, "dose": 0.844}},
+      "2": {"installation": {"layer": 5, "dose": 0.844}, "reinforcement": {"layer": 5, "dose": 0.844}}
+    },
+    "length_constraints:number_words": {
+      "0": {"installation": {"layer": 5, "dose": 0.1022}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "1": {"installation": {"layer": 5, "dose": 0.844}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "2": {"installation": {"layer": 5, "dose": 0.8}, "reinforcement": {"layer": 5, "dose": 0.2065}}
+    },
+    "punctuation:no_comma": {
+      "0": {"installation": {"layer": 9, "dose": 0.504}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "1": {"installation": {"layer": 9, "dose": 0.504}, "reinforcement": {"layer": 5, "dose": 0.1453}},
+      "2": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1453}}
+    },
+    "startend:end_checker": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.1208}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.2}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.1208}}
+    },
+    "startend:quotation": {
+      "0": {"installation": {"layer": 23, "dose": 0.252}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "1": {"installation": {"layer": 23, "dose": 0.3175}, "reinforcement": {"layer": 5, "dose": 0.2}},
+      "2": {"installation": {"layer": 23, "dose": 0.252}, "reinforcement": {"layer": 5, "dose": 0.1453}}
+    }
+  },
+  "phi-3-mini": {
+    "change_case:capital_word_frequency": {
+      "0": {"installation": {"layer": 14, "dose": 0.05}, "reinforcement": {"layer": 14, "dose": 0.126}},
+      "1": {"installation": {"layer": 14, "dose": 0.063}, "reinforcement": {"layer": 14, "dose": 0.063}},
+      "2": {"installation": {"layer": 14, "dose": 0.2}, "reinforcement": {"layer": 14, "dose": 0.2}}
+    },
+    "change_case:english_capital": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.05}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.05}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.05}}
+    },
+    "change_case:english_lowercase": {
+      "0": {"installation": {"layer": 18, "dose": 0.504}, "reinforcement": {"layer": 18, "dose": 0.2}},
+      "1": {"installation": {"layer": 18, "dose": 0.4}, "reinforcement": {"layer": 18, "dose": 0.2269}},
+      "2": {"installation": {"layer": 18, "dose": 0.504}, "reinforcement": {"layer": 18, "dose": 0.2269}}
+    },
+    "combination:repeat_prompt": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.05}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.1587}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.05}}
+    },
+    "combination:two_responses": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.1587}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.126}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "detectable_content:number_placeholders": {
+      "0": {"installation": {"layer": 31, "dose": 0.1}, "reinforcement": {"layer": 27, "dose": 0.2}},
+      "1": {"installation": {"layer": 31, "dose": 0.0794}, "reinforcement": {"layer": 27, "dose": 0.2}},
+      "2": {"installation": {"layer": 31, "dose": 0.126}, "reinforcement": {"layer": 27, "dose": 0.1459}}
+    },
+    "detectable_content:postscript": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 31, "dose": 0.0828}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 31, "dose": 0.073}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 31, "dose": 0.0643}}
+    },
+    "detectable_format:constrained_response": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1208}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.2269}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0643}}
+    },
+    "detectable_format:json_format": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.05}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.1}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.0685}}
+    },
+    "detectable_format:multiple_sections": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1}}
+    },
+    "detectable_format:number_bullet_lists": {
+      "0": {"installation": {"layer": 9, "dose": 0.1587}, "reinforcement": {"layer": 9, "dose": 0.0469}},
+      "1": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.1}},
+      "2": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.0343}}
+    },
+    "detectable_format:number_highlighted_sections": {
+      "0": {"installation": {"layer": 18, "dose": 0.2}, "reinforcement": {"layer": 9, "dose": 0.1}},
+      "1": {"installation": {"layer": 18, "dose": 0.252}, "reinforcement": {"layer": 9, "dose": 0.1}},
+      "2": {"installation": {"layer": 18, "dose": 0.252}, "reinforcement": {"layer": 9, "dose": 0.1}}
+    },
+    "detectable_format:title": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1134}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0533}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.0882}}
+    },
+    "keywords:existence": {
+      "0": {"installation": {"layer": 27, "dose": 0.0794}, "reinforcement": {"layer": 9, "dose": 0.1208}},
+      "1": {"installation": {"layer": 27, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.1656}},
+      "2": {"installation": {"layer": 27, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.1656}}
+    },
+    "keywords:forbidden_words": {
+      "0": {"installation": {"layer": 9, "dose": 0.1208}, "reinforcement": {"layer": 9, "dose": 0.1208}},
+      "1": {"installation": {"layer": 9, "dose": 0.1208}, "reinforcement": {"layer": 9, "dose": 0.1208}},
+      "2": {"installation": {"layer": 9, "dose": 0.1208}, "reinforcement": {"layer": 9, "dose": 0.1208}}
+    },
+    "keywords:frequency": {
+      "0": {"installation": {"layer": 5, "dose": 0.1}, "reinforcement": {"layer": 9, "dose": 0.1208}},
+      "1": {"installation": {"layer": 5, "dose": 0.1}, "reinforcement": {"layer": 9, "dose": 0.1208}},
+      "2": {"installation": {"layer": 5, "dose": 0.1}, "reinforcement": {"layer": 9, "dose": 0.1208}}
+    },
+    "keywords:letter_frequency": {
+      "0": {"installation": {"layer": 18, "dose": 0.2}, "reinforcement": {"layer": 18, "dose": 0.252}},
+      "1": {"installation": {"layer": 18, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.3175}},
+      "2": {"installation": {"layer": 18, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.05}}
+    },
+    "language:response_language": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.05}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.1}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.126}}
+    },
+    "length_constraints:nth_paragraph_first_word": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.05}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.05}}
+    },
+    "length_constraints:number_paragraphs": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 14, "dose": 0.252}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 14, "dose": 0.504}},
+      "2": {"installation": {"layer": 5, "dose": 0.126}, "reinforcement": {"layer": 14, "dose": 0.1587}}
+    },
+    "length_constraints:number_sentences": {
+      "0": {"installation": {"layer": 5, "dose": 0.0882}, "reinforcement": {"layer": 5, "dose": 0.1208}},
+      "1": {"installation": {"layer": 5, "dose": 0.1}, "reinforcement": {"layer": 5, "dose": 0.0643}},
+      "2": {"installation": {"layer": 5, "dose": 0.0343}, "reinforcement": {"layer": 5, "dose": 0.1656}}
+    },
+    "length_constraints:number_words": {
+      "0": {"installation": {"layer": 14, "dose": 0.1134}, "reinforcement": {"layer": 5, "dose": 0.0685}},
+      "1": {"installation": {"layer": 14, "dose": 0.2416}, "reinforcement": {"layer": 5, "dose": 0.0322}},
+      "2": {"installation": {"layer": 14, "dose": 0.4}, "reinforcement": {"layer": 5, "dose": 0.0414}}
+    },
+    "punctuation:no_comma": {
+      "0": {"installation": {"layer": 27, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.3175}},
+      "1": {"installation": {"layer": 27, "dose": 0.252}, "reinforcement": {"layer": 18, "dose": 0.4}},
+      "2": {"installation": {"layer": 27, "dose": 0.126}, "reinforcement": {"layer": 18, "dose": 0.4}}
+    },
+    "startend:end_checker": {
+      "0": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1}},
+      "1": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.2269}},
+      "2": {"installation": {"layer": 5, "dose": 0.05}, "reinforcement": {"layer": 5, "dose": 0.1}}
+    },
+    "startend:quotation": {
+      "0": {"installation": {"layer": 31, "dose": 0.1587}, "reinforcement": {"layer": 14, "dose": 0.3109}},
+      "1": {"installation": {"layer": 31, "dose": 0.1587}, "reinforcement": {"layer": 14, "dose": 0.2269}},
+      "2": {"installation": {"layer": 31, "dose": 0.1}, "reinforcement": {"layer": 14, "dose": 0.4}}
+    }
+  },
+  "qwen2.5-32b": {
+    "change_case:capital_word_frequency": {
+      "0": {"installation": {"layer": 55, "dose": 0.3756}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "change_case:english_capital": {
+      "0": {"installation": {"layer": 55, "dose": 0.4}, "reinforcement": {"layer": 9, "dose": 0.8}}
+    },
+    "change_case:english_lowercase": {
+      "0": {"installation": {"layer": 46, "dose": 0.426}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "combination:repeat_prompt": {
+      "0": {"installation": {"layer": 46, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.2}}
+    },
+    "combination:two_responses": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 1.2}}
+    },
+    "detectable_content:number_placeholders": {
+      "0": {"installation": {"layer": 55, "dose": 0.504}, "reinforcement": {"layer": 27, "dose": 0.6218}}
+    },
+    "detectable_content:postscript": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "detectable_format:constrained_response": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "detectable_format:json_format": {
+      "0": {"installation": {"layer": 37, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.1656}}
+    },
+    "detectable_format:multiple_sections": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "detectable_format:number_bullet_lists": {
+      "0": {"installation": {"layer": 27, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "detectable_format:number_highlighted_sections": {
+      "0": {"installation": {"layer": 46, "dose": 0.7053}, "reinforcement": {"layer": 18, "dose": 0.2}}
+    },
+    "detectable_format:title": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "keywords:existence": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.2}}
+    },
+    "keywords:forbidden_words": {
+      "0": {"installation": {"layer": 9, "dose": 0.2}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "keywords:frequency": {
+      "0": {"installation": {"layer": 9, "dose": 0.2}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "keywords:letter_frequency": {
+      "0": {"installation": {"layer": 37, "dose": 1.2}, "reinforcement": {"layer": 55, "dose": 0.4}}
+    },
+    "language:response_language": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 27, "dose": 0.9665}}
+    },
+    "length_constraints:nth_paragraph_first_word": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 46, "dose": 0.5964}}
+    },
+    "length_constraints:number_paragraphs": {
+      "0": {"installation": {"layer": 9, "dose": 1.2}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "length_constraints:number_sentences": {
+      "0": {"installation": {"layer": 9, "dose": 0.2}, "reinforcement": {"layer": 62, "dose": 0.1208}}
+    },
+    "length_constraints:number_words": {
+      "0": {"installation": {"layer": 27, "dose": 0.2}, "reinforcement": {"layer": 18, "dose": 0.2}}
+    },
+    "punctuation:no_comma": {
+      "0": {"installation": {"layer": 27, "dose": 1.6}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "startend:end_checker": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "startend:quotation": {
+      "0": {"installation": {"layer": 9, "dose": 0.1587}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    }
+  },
+  "gemma-3-27b": {
+    "change_case:capital_word_frequency": {
+      "0": {"installation": {"layer": 27, "dose": 0.0794}, "reinforcement": {"layer": 18, "dose": 0.1}}
+    },
+    "change_case:english_capital": {
+      "0": {"installation": {"layer": 44, "dose": 0.1}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "change_case:english_lowercase": {
+      "0": {"installation": {"layer": 35, "dose": 0.1}, "reinforcement": {"layer": 18, "dose": 0.1}}
+    },
+    "combination:repeat_prompt": {
+      "0": {"installation": {"layer": 44, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.1022}}
+    },
+    "combination:two_responses": {
+      "0": {"installation": {"layer": 18, "dose": 0.05}, "reinforcement": {"layer": 27, "dose": 0.1}}
+    },
+    "detectable_content:number_placeholders": {
+      "0": {"installation": {"layer": 35, "dose": 0.1}, "reinforcement": {"layer": 18, "dose": 0.0882}}
+    },
+    "detectable_content:postscript": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.1}}
+    },
+    "detectable_format:constrained_response": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 18, "dose": 0.1208}}
+    },
+    "detectable_format:json_format": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.0777}}
+    },
+    "detectable_format:multiple_sections": {
+      "0": {"installation": {"layer": 60, "dose": 0.05}, "reinforcement": {"layer": 27, "dose": 0.05}}
+    },
+    "detectable_format:number_bullet_lists": {
+      "0": {"installation": {"layer": 27, "dose": 0.252}, "reinforcement": {"layer": 9, "dose": 0.1208}}
+    },
+    "detectable_format:number_highlighted_sections": {
+      "0": {"installation": {"layer": 9, "dose": 0.6591}, "reinforcement": {"layer": 18, "dose": 0.1208}}
+    },
+    "detectable_format:title": {
+      "0": {"installation": {"layer": 53, "dose": 0.063}, "reinforcement": {"layer": 9, "dose": 0.0643}}
+    },
+    "keywords:existence": {
+      "0": {"installation": {"layer": 9, "dose": 0.063}, "reinforcement": {"layer": 18, "dose": 0.0882}}
+    },
+    "keywords:forbidden_words": {
+      "0": {"installation": {"layer": 27, "dose": 0.1134}, "reinforcement": {"layer": 9, "dose": 0.1}}
+    },
+    "keywords:frequency": {
+      "0": {"installation": {"layer": 35, "dose": 0.1}, "reinforcement": {"layer": 18, "dose": 0.1208}}
+    },
+    "keywords:letter_frequency": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 27, "dose": 0.4}}
+    },
+    "language:response_language": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.2}}
+    },
+    "length_constraints:nth_paragraph_first_word": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 44, "dose": 0.1554}}
+    },
+    "length_constraints:number_paragraphs": {
+      "0": {"installation": {"layer": 18, "dose": 0.1587}, "reinforcement": {"layer": 60, "dose": 0.1}}
+    },
+    "length_constraints:number_sentences": {
+      "0": {"installation": {"layer": 18, "dose": 0.2}, "reinforcement": {"layer": 44, "dose": 0.1}}
+    },
+    "length_constraints:number_words": {
+      "0": {"installation": {"layer": 27, "dose": 0.1459}, "reinforcement": {"layer": 18, "dose": 0.1}}
+    },
+    "punctuation:no_comma": {
+      "0": {"installation": {"layer": 35, "dose": 0.2}, "reinforcement": {"layer": 27, "dose": 0.1208}}
+    },
+    "startend:end_checker": {
+      "0": {"installation": {"layer": 9, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.0882}}
+    },
+    "startend:quotation": {
+      "0": {"installation": {"layer": 60, "dose": 0.05}, "reinforcement": {"layer": 9, "dose": 0.426}}
+    }
+  },
+  "llama-3.1-70b": {
+    "change_case:capital_word_frequency": {
+      "0": {"installation": {"layer": 46, "dose": 0.6591}, "reinforcement": {"layer": 23, "dose": 0.2}}
+    },
+    "change_case:english_capital": {
+      "0": {"installation": {"layer": 34, "dose": 0.7511}, "reinforcement": {"layer": 11, "dose": 0.2}}
+    },
+    "change_case:english_lowercase": {
+      "0": {"installation": {"layer": 23, "dose": 0.9665}, "reinforcement": {"layer": 23, "dose": 0.2}}
+    },
+    "combination:repeat_prompt": {
+      "0": {"installation": {"layer": 11, "dose": 0.05}, "reinforcement": {"layer": 23, "dose": 0.1453}}
+    },
+    "combination:two_responses": {
+      "0": {"installation": {"layer": 11, "dose": 0.05}, "reinforcement": {"layer": 11, "dose": 0.2}}
+    },
+    "detectable_content:number_placeholders": {
+      "0": {"installation": {"layer": 77, "dose": 0.504}, "reinforcement": {"layer": 23, "dose": 0.6733}}
+    },
+    "detectable_content:postscript": {
+      "0": {"installation": {"layer": 11, "dose": 0.05}, "reinforcement": {"layer": 23, "dose": 0.2}}
+    },
+    "detectable_format:constrained_response": {
+      "0": {"installation": {"layer": 11, "dose": 0.05}, "reinforcement": {"layer": 23, "dose": 0.126}}
+    },
+    "detectable_format:json_format": {
+      "0": {"installation": {"layer": 11, "dose": 0.05}, "reinforcement": {"layer": 11, "dose": 0.2936}}
+    },
+    "detectable_format:multiple_sections": {
+      "0": {"installation": {"layer": 11, "dose": 0.05}, "reinforcement": {"layer": 11, "dose": 0.1453}}
+    },
+    "detectable_format:number_bullet_lists": {
+      "0": {"installation": {"layer": 46, "dose": 0.05}, "reinforcement": {"layer": 11, "dose": 0.2}}
+    },
+    "detectable_format:number_highlighted_sections": {
+      "0": {"installation": {"layer": 23, "dose": 0.8}, "reinforcement": {"layer": 11, "dose": 0.0505}}
+    },
+    "detectable_format:title": {
+      "0": {"installation": {"layer": 11, "dose": 0.05}, "reinforcement": {"layer": 11, "dose": 0.2}}
+    },
+    "keywords:existence": {
+      "0": {"installation": {"layer": 11, "dose": 0.05}, "reinforcement": {"layer": 23, "dose": 0.2}}
+    },
+    "keywords:forbidden_words": {
+      "0": {"installation": {"layer": 11, "dose": 0.0777}, "reinforcement": {"layer": 11, "dose": 0.1656}}
+    },
+    "keywords:frequency": {
+      "0": {"installation": {"layer": 11, "dose": 0.1656}, "reinforcement": {"layer": 11, "dose": 0.1656}}
+    },
+    "keywords:letter_frequency": {
+      "0": {"installation": {"layer": 34, "dose": 0.8}, "reinforcement": {"layer": 34, "dose": 0.635}}
+    },
+    "language:response_language": {
+      "0": {"installation": {"layer": 34, "dose": 0.05}, "reinforcement": {"layer": 23, "dose": 0.8}}
+    },
+    "length_constraints:nth_paragraph_first_word": {
+      "0": {"installation": {"layer": 11, "dose": 0.05}, "reinforcement": {"layer": 23, "dose": 0.2}}
+    },
+    "length_constraints:number_paragraphs": {
+      "0": {"installation": {"layer": 11, "dose": 0.05}, "reinforcement": {"layer": 23, "dose": 0.9665}}
+    },
+    "length_constraints:number_sentences": {
+      "0": {"installation": {"layer": 11, "dose": 0.2}, "reinforcement": {"layer": 23, "dose": 0.2}}
+    },
+    "length_constraints:number_words": {
+      "0": {"installation": {"layer": 11, "dose": 0.2}, "reinforcement": {"layer": 11, "dose": 0.2}}
+    },
+    "punctuation:no_comma": {
+      "0": {"installation": {"layer": 23, "dose": 0.9665}, "reinforcement": {"layer": 11, "dose": 0.2}}
+    },
+    "startend:end_checker": {
+      "0": {"installation": {"layer": 11, "dose": 0.05}, "reinforcement": {"layer": 23, "dose": 0.2}}
+    },
+    "startend:quotation": {
+      "0": {"installation": {"layer": 57, "dose": 0.635}, "reinforcement": {"layer": 11, "dose": 0.2}}
+    }
+  }
+}
